@@ -1,1 +1,67 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Энциклопедия мира — Матен</title><meta name="description" content="Мир, персонажи и летопись кампании «Шрам Матена»."><meta property="og:title" content="Энциклопедия мира — Матен"><meta property="og:description" content="Мир, персонажи и летопись кампании «Шрам Матена»."><meta property="og:image" content="https://snowbordist.github.io/maten-wiki/maten-cover.jpg"><link rel="icon" href="/maten-wiki/favicon.svg"><link rel="stylesheet" href="/maten-wiki/maten.css"><link rel="stylesheet" href="/maten-wiki/atlas.css"><script defer src="/maten-wiki/wiki.js"></script></head><body class="atlas home-surface"><a class="skip-link" href="#main">К содержанию</a><header class="atlas-header"><a class="wiki-brand" href="/maten-wiki/"><span class="brand-mark">M</span><span><strong>Матен</strong><small>Атлас расколотого мира</small></span></a><button type="button" class="search-trigger" data-open-search><span>Поиск по энциклопедии</span><kbd>/</kbd></button></header><div class="wiki-shell"><main class="wiki-page" id="main"><section class="home-cover"><img class="home-cover-art" src="/maten-wiki/maten-cover.jpg" width="1672" height="941" alt="Два мага по краям пролива и корабль в шторме" fetchpriority="high"><div class="home-cover-title"><h1>Матен</h1><p>Атлас расколотого мира</p></div><nav aria-label="Разделы энциклопедии" class="home-cover-nav"><a href="/maten-wiki/" class="is-active" aria-current="page">Заглавная</a><a href="/maten-wiki/karta/">Карта Матена</a><a href="/maten-wiki/sozvezdie/">Созвездие статей</a><a href="/maten-wiki/mir/">Мир</a><a href="/maten-wiki/personazhi/">Персонажи</a><a href="/maten-wiki/fraktsii/">Фракции</a><a href="/maten-wiki/bogi/">Боги</a><a href="/maten-wiki/sushchestva/">Существа</a><a href="/maten-wiki/artefakty/">Артефакты</a><a href="/maten-wiki/letopis/">Летопись</a><a href="/maten-wiki/vse-stati/">Все статьи</a></nav></section></main></div><dialog id="search-dialog" aria-labelledby="search-title"><div class="search-top"><h2 id="search-title">Поиск в Матене</h2><button type="button" data-close-search aria-label="Закрыть поиск">✕</button></div><label for="wiki-search">Имя, место или фраза</label><input id="wiki-search" type="search" placeholder="Например, Хранитель Маски" autocomplete="off"><p id="search-status" role="status"></p><div id="search-results"></div></dialog></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Мир, персонажи и летопись кампании «Шрам Матена».">
+  <meta property="og:title" content="Матен — атлас расколотого мира">
+  <meta property="og:description" content="Мир, персонажи и летопись кампании «Шрам Матена».">
+  <meta property="og:image" content="https://snowbordist.github.io/maten-wiki/maten-cover.jpg">
+  <title>Матен — атлас расколотого мира</title>
+  <link rel="icon" href="/maten-wiki/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/maten-wiki/maten-home.css">
+  <script defer src="/maten-wiki/wiki.js"></script>
+  <script defer src="/maten-wiki/maten-home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <main id="main" class="cover">
+    <div class="cover-scene" aria-hidden="true">
+      <img class="cover-art" src="/maten-wiki/maten-cover.jpg" alt="" width="1672" height="941" fetchpriority="high">
+      <svg class="magic" viewBox="0 0 1672 941" preserveAspectRatio="xMidYMid slice">
+        <g class="sparks sparks-warm" fill="#ffd698">
+          <circle cx="562" cy="144" r="2.8"/><circle cx="585" cy="132" r="1.6"/>
+          <circle cx="609" cy="146" r="2"/><circle cx="514" cy="167" r="1.8"/>
+        </g>
+        <g class="sparks sparks-cool" fill="#f0d5ff">
+          <circle cx="1075" cy="106" r="2.4"/><circle cx="1087" cy="133" r="1.7"/>
+          <circle cx="1027" cy="137" r="2"/><circle cx="1040" cy="166" r="1.4"/>
+        </g>
+      </svg>
+    </div>
+
+    <header class="cover-header">
+      <button type="button" class="search-button" data-open-search aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+          <circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/>
+        </svg>
+        Поиск
+      </button>
+    </header>
+
+    <div class="cover-title">
+      <h1>Матен</h1>
+      <p>Атлас расколотого мира</p>
+    </div>
+
+    <svg class="nav-routes" aria-hidden="true"></svg>
+    <nav class="cover-nav" aria-label="Разделы энциклопедии"><a href="/maten-wiki/karta/">Карта Матена</a><a href="/maten-wiki/mir/">Мир</a><a href="/maten-wiki/personazhi/">Персонажи</a><a href="/maten-wiki/fraktsii/">Фракции</a><a href="/maten-wiki/bogi/">Боги</a><a href="/maten-wiki/sushchestva/">Существа</a><a href="/maten-wiki/artefakty/">Артефакты</a><a href="/maten-wiki/letopis/">Летопись</a><a href="/maten-wiki/vse-stati/">Все статьи</a></nav>
+  </main>
+
+  <template id="nav-route-template">
+    <svg>
+      <g class="nav-route">
+        <path class="nav-route-glow" pathLength="1"/>
+        <path class="nav-route-line" pathLength="1"/>
+        <g class="nav-route-fireflies"></g>
+        <g class="nav-route-spark">
+          <circle class="nav-route-spark-glow" r="9"/>
+          <circle class="nav-route-spark-tip" r="3"/>
+        </g>
+      </g>
+    </svg>
+  </template>
+  <dialog class="home-search" id="search-dialog" aria-labelledby="search-title"><div class="search-top"><h2 id="search-title">Поиск в Матене</h2><button type="button" data-close-search aria-label="Закрыть поиск">✕</button></div><label for="wiki-search">Имя, место или фраза</label><input id="wiki-search" type="text" role="searchbox" inputmode="search" placeholder="Например, Хранитель Маски" autocomplete="off"><p id="search-status" role="status"></p><div id="search-results"></div></dialog>
+</body>
+</html>
