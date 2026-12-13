@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "ed53d153-c046-405d-a11c-4b1e5bfe9182",
+  "revision": "a64640cf-8bb7-4f7d-9c38-206b38d121ba",
   "articles": [
     {
       "id": "personazhi/elianora-khan",
@@ -1260,14 +1260,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/22237e2a-9406-4fc5-bb1c-6a32d55f1ced.webp",
           "role": "card",
-          "src": "/maten-wiki/arsen-card.png",
-          "caption": "Арсен",
-          "alt": "Арсен",
-          "position": 50
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T19:34:56.712Z"
     },
     {
       "id": "fraktsii/tserkov-solntsa",
