@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "e59699f6-0d0e-430c-b615-e881189c1f86",
+  "revision": "2ab48a2f-4904-42b2-8d9e-253a24eb80c0",
   "articles": [
     {
       "id": "personazhi/elianora-khan",
@@ -988,14 +988,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/3dadd7a4-1f7c-4581-8af9-eb7f8c3d7c30.webp",
           "role": "card",
-          "src": "/maten-wiki/hranitel-maski-card.png",
-          "caption": "Хранитель Маски/Элиар Целитель",
-          "alt": "Хранитель Маски/Элиар Целитель",
-          "position": 50
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T19:19:23.245Z"
     },
     {
       "id": "personazhi/torvald-chetyryohpalyi",
@@ -1537,14 +1538,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/7fc16102-8c02-47fb-9c20-b6165dc3d7d9.webp",
           "role": "card",
-          "src": "/maten-wiki/algus-bessmertnyi.png",
-          "caption": "Алгус Бессмертный",
-          "alt": "Алгус Бессмертный, окружённый четырьмя великими стихиями",
-          "position": 50
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T19:20:12.526Z"
     },
     {
       "id": "fraktsii/orden-pilaushey-rosy",
