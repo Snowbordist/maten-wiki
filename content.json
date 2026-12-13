@@ -1,7 +1,47 @@
 {
   "version": 2,
-  "revision": "a64640cf-8bb7-4f7d-9c38-206b38d121ba",
+  "revision": "c5bf0781-5ca5-4cda-91c3-e061d82033b1",
   "articles": [
+    {
+      "id": "personazhi/lior-vess",
+      "section": "personazhi",
+      "slug": "lior-vess",
+      "title": "Лиор Весс",
+      "summary": "Маг-дипломат",
+      "category": "",
+      "aliases": [],
+      "related": [],
+      "markdown": null,
+      "bodyHtml": "Лиор Весс, главный маг филиала гильдии Искателей в Сил'Форде, маг - дипломат, представитель конфедерации Селиндар, и всё это за 30 лет. Умён, жаден до знаний. Наши герои встретили его в башне магии Сил'Форда",
+      "facts": [
+        {
+          "label": "Раса",
+          "value": "Полуэльф"
+        },
+        {
+          "label": "Фракция",
+          "value": "Гильдия Искателей/Аристократы Селиндара"
+        },
+        {
+          "label": "Местоположение",
+          "value": "Сил'Форд"
+        },
+        {
+          "label": "Статус",
+          "value": "Жив"
+        }
+      ],
+      "images": [
+        {
+          "src": "/maten-wiki/media/8c0f8e82-f323-402a-8dba-faf6a54b8d57.webp",
+          "role": "card",
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
+        }
+      ],
+      "updated": "2026-12-13T19:51:02.691Z"
+    },
     {
       "id": "personazhi/elianora-khan",
       "section": "personazhi",
