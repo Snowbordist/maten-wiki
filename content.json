@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "b595d25f-6b49-4116-9ffa-a25b9636b3ed",
+  "revision": "ed53d153-c046-405d-a11c-4b1e5bfe9182",
   "articles": [
     {
       "id": "personazhi/elianora-khan",
@@ -1064,14 +1064,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/088ae2ff-675a-46e9-9cb5-8b350b0b6f37.webp",
           "role": "card",
-          "src": "/maten-wiki/tirion-mellar-card.png",
           "caption": "",
-          "alt": "Тирион Меллар",
-          "position": 50
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T19:29:23.414Z"
     },
     {
       "id": "personazhi/sil-van-de-paris",
