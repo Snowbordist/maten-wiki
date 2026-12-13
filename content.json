@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "89002fc8-7f8e-47e7-b067-512a1805e398",
+  "revision": "ce60c38f-6154-4158-b7d1-790073d9c0f4",
   "articles": [
     {
       "id": "bogi/shair",
@@ -329,14 +329,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/213aa856-6f4a-4e6f-8733-e29b134b30b6.webp",
+          "src": "/maten-wiki/media/2306c552-33b2-4fa2-9546-56efe2257fe3.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:57:21.363Z"
+      "updated": "2026-12-13T18:41:52.053Z"
     },
     {
       "id": "personazhi/eneliya",
@@ -373,14 +373,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/1d40784e-897b-42c3-aba1-0bf2fd87ec10.webp",
+          "src": "/maten-wiki/media/34ccbe25-febf-43b7-82b3-827b05b4dba0.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:57:11.703Z"
+      "updated": "2026-12-13T18:42:23.974Z"
     },
     {
       "id": "personazhi/hopfen-fon-ungeflyugelts",
@@ -417,14 +417,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/0e2f39aa-28c7-4797-b4f8-53b5335786a1.webp",
+          "src": "/maten-wiki/media/80bc16ab-ba97-48b5-8063-17755b865b1f.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:57:00.053Z"
+      "updated": "2026-12-13T18:42:48.387Z"
     },
     {
       "id": "personazhi/astrid",
@@ -461,14 +461,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/a23244c0-3b4c-49f8-b147-841a8e298b60.webp",
+          "src": "/maten-wiki/media/a99c919b-9410-495f-a435-c1b07c7e2000.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:56:50.243Z"
+      "updated": "2026-12-13T18:43:12.183Z"
     },
     {
       "id": "personazhi/tant-belyy-kogot",
@@ -505,14 +505,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/4c9f1308-8122-466c-ba5b-b70c4118ff63.webp",
+          "src": "/maten-wiki/media/7194d61e-8bf4-47a0-b926-dc106490f935.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:56:37.057Z"
+      "updated": "2026-12-13T18:43:36.844Z"
     },
     {
       "id": "personazhi/lirik-aneudalas",
@@ -549,14 +549,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/44b31091-d592-40d8-b8f0-b7a0bf8d91e4.webp",
+          "src": "/maten-wiki/media/2e832cbb-1b8b-47db-b92d-8f55a4cc2ff2.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:56:21.886Z"
+      "updated": "2026-12-13T18:43:57.922Z"
     },
     {
       "id": "personazhi/sil-akvi",
@@ -593,14 +593,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/f3a8a300-e7b5-46c4-9e50-245aab395c6a.webp",
+          "src": "/maten-wiki/media/948438a3-52e9-41fd-ade0-9f1e5e4dbea9.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:56:09.613Z"
+      "updated": "2026-12-13T18:44:21.199Z"
     },
     {
       "id": "personazhi/farisk",
@@ -637,14 +637,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/6bc1fa32-f78b-442d-8b25-4eee8e404f23.webp",
+          "src": "/maten-wiki/media/1c6ebb31-d493-4376-a52d-d3bd5b71ef6b.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-07T17:55:49.671Z"
+      "updated": "2026-12-13T18:44:41.317Z"
     },
     {
       "id": "mir/kasty-i-sozidateli-kragmara",
