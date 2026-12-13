@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "ce60c38f-6154-4158-b7d1-790073d9c0f4",
+  "revision": "eb1a9533-eddd-477b-b216-6d9f1f428e2f",
   "articles": [
     {
       "id": "bogi/shair",
@@ -779,14 +779,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/84007b17-d994-4998-a6a8-68717c4b3257.webp",
+          "src": "/maten-wiki/media/cc951349-40b2-4532-80b4-3aa168712676.webp",
           "role": "card",
-          "caption": "Учёный с секретом",
+          "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-10-04T11:38:13.739Z"
+      "updated": "2026-12-13T18:49:41.713Z"
     },
     {
       "id": "mir/lunnaya-konfederatsiya-selindar",
