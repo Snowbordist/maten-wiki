@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "0aa5f49c-3411-42b0-a1c7-2009ed0cf06b",
+  "revision": "63061183-5617-47f4-be84-f90d3b5a50e3",
   "articles": [
     {
       "id": "personazhi/lior-vess",
@@ -121,14 +121,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/8400e726-701b-4b20-b283-fee887c67f4b.webp",
+          "src": "/maten-wiki/media/03201167-7b38-4559-aa87-3b0e80b7c57b.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:41:14.830Z"
+      "updated": "2026-12-13T21:06:52.095Z"
     },
     {
       "id": "bogi/tarvos",
@@ -169,14 +169,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/33842407-1dcf-4ea7-8050-22d13ec4077e.webp",
+          "src": "/maten-wiki/media/552fbebc-a0cf-4a72-83fe-5429ef7c0960.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:41:43.816Z"
+      "updated": "2026-12-13T21:03:24.593Z"
     },
     {
       "id": "bogi/aestra",
@@ -217,14 +217,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/21a9ec6e-3a5c-4bfd-9b31-7cf171ee5a9f.webp",
+          "src": "/maten-wiki/media/6358fe86-ee00-4020-b81b-97d62616ffdb.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:42:13.777Z"
+      "updated": "2026-12-13T21:03:50.709Z"
     },
     {
       "id": "bogi/eyra",
@@ -269,14 +269,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/d655c5a8-799f-4d3e-b431-bc57ec299b92.webp",
+          "src": "/maten-wiki/media/0f9d7012-24a3-469d-9b28-6fbfabd6df91.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:42:34.519Z"
+      "updated": "2026-12-13T21:07:11.590Z"
     },
     {
       "id": "bogi/lirael",
@@ -317,14 +317,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/2a29d27d-3c4a-4304-9fa9-053a6174546c.webp",
+          "src": "/maten-wiki/media/a44ee445-63cd-4f84-a4ae-caf12c0596b3.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:43:15.596Z"
+      "updated": "2026-12-13T21:04:18.064Z"
     },
     {
       "id": "bogi/morveya",
@@ -365,14 +365,14 @@
       ],
       "images": [
         {
-          "src": "/maten-wiki/media/5aef8933-ef72-4382-9557-96c3fd7ddd1b.webp",
+          "src": "/maten-wiki/media/5a4607f2-064f-41c2-949b-75b6aeb40f83.webp",
           "role": "card",
           "caption": "",
           "alt": "Иллюстрация",
           "position": 0
         }
       ],
-      "updated": "2026-11-09T18:43:51.699Z"
+      "updated": "2026-12-13T21:04:40.341Z"
     },
     {
       "id": "personazhi/ergon",
@@ -1412,15 +1412,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/dbfdb71a-9252-461e-86c5-d65895b54297.webp",
           "role": "card",
-          "src": "/maten-wiki/ur-kalet.png",
-          "caption": "Ур-Калет · Голос Меж Миров",
-          "alt": "Ур-Калет, Владыка Изначальной Магии и Голос Меж Миров",
+          "caption": "",
+          "alt": "Иллюстрация",
           "position": 0
         }
       ],
       "imported": true,
-      "updated": "2026-11-07T20:52:40.840Z"
+      "updated": "2026-12-13T21:05:06.224Z"
     },
     {
       "id": "bogi/solumen",
@@ -1457,15 +1457,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/a052cca8-37f3-41b9-a47f-2e82be5ab39f.webp",
           "role": "card",
-          "src": "/maten-wiki/solumen.png",
-          "caption": "Солумен · Бог Солнца",
-          "alt": "Солумен, Бог Солнца и Великий Творец",
+          "caption": "",
+          "alt": "Иллюстрация",
           "position": 0
         }
       ],
       "imported": true,
-      "updated": "2026-11-07T20:31:29.896Z"
+      "updated": "2026-12-13T21:05:31.373Z"
     },
     {
       "id": "mir/geopoliticheskoe-ustroystvo",
