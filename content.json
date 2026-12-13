@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "c5bf0781-5ca5-4cda-91c3-e061d82033b1",
+  "revision": "87d3c6c2-df92-4638-abb2-35f686f68dd3",
   "articles": [
     {
       "id": "personazhi/lior-vess",
@@ -1261,14 +1261,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/012777e5-7c70-415b-850c-686fb5306899.webp",
           "role": "card",
-          "src": "/maten-wiki/lyutsiana-card.png",
           "caption": "",
-          "alt": "Люциана",
-          "position": 50
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T19:52:39.158Z"
     },
     {
       "id": "personazhi/arsen",
