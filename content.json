@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "bc9b50a7-e0ef-4fba-8df3-6a546729c54b",
+  "revision": "29846df2-d245-4ed7-b9b6-fc69b74db6bc",
   "articles": [
     {
       "id": "personazhi/lior-vess",
@@ -1538,14 +1538,15 @@
       ],
       "images": [
         {
+          "src": "/maten-wiki/media/a62af7f4-6879-423a-a2aa-4c916355ef3a.webp",
           "role": "card",
-          "src": "/maten-wiki/bezlikiy.png",
-          "caption": "Безликий · Владыка Пустого Лика",
-          "alt": "Безликий, Владыка Пустого Лика",
-          "position": 50
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-13T20:18:13.143Z"
     },
     {
       "id": "personazhi/algus-bessmertnyi",
