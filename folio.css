@@ -1,0 +1,76 @@
+.atlas:is(.article-surface,:has(.character-gallery)) .wiki-page {
+  --brass:#956b30;
+  --hair:#cdb68e;
+  background:linear-gradient(105deg,#ebddc442,transparent 35%,#fff9ed55),#f6efe1;
+  outline:1px solid #b69a665e;
+  outline-offset:-9px;
+  box-shadow:0 16px 48px #080d1499;
+}
+.atlas .page-heading:has(.rule) {border:0;padding-bottom:0;margin-bottom:0}
+.atlas .page-heading:has(.rule) h1 {
+  font:normal clamp(36px,4.5vw,60px)/1.09 Georgia,serif;
+  color:#36271d;letter-spacing:-.025em;text-wrap:balance;overflow-wrap:anywhere
+}
+.atlas .page-heading:has(.rule) p:last-of-type:not(.page-kicker) {
+  font:italic clamp(17px,1.55vw,21px)/1.45 Georgia,serif;color:#74542e;margin:10px 0 0
+}
+.rule {display:flex;align-items:center;color:var(--brass);margin:15px 0 20px}
+.rule svg {width:116px;height:28px}
+.rule:before,.rule:after {content:"";height:1px;background:linear-gradient(90deg,#bea57877,var(--brass));flex:1}
+.rule:after {transform:rotate(180deg)}
+.atlas.article-surface .article-layout:not(.without-facts) {grid-template-columns:minmax(0,1fr) 30%;gap:clamp(26px,3vw,48px)}
+.article-surface .without-facts .article-main {max-width:700px;margin:auto;width:100%}
+.atlas.article-surface .article-copy,.atlas.article-surface .article-copy p {
+  font:normal 18px/1.72 Georgia,serif;color:#362d23;text-wrap:pretty;hyphens:auto
+}
+.atlas.article-surface .article-copy p {margin:0 0 1.05em}
+.atlas.article-surface .article-copy>p:first-child:not(:has(img))::first-letter {
+  float:left;font:normal 3.95em/.84 Georgia,serif;color:#89561f;padding:.07em .1em 0 0
+}
+.article-surface .article-copy:after {
+  content:"";display:block;clear:both;width:104px;height:16px;margin:30px auto;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 104 16'%3E%3Cpath fill='none' stroke='%23a77d43' d='M0 8h37q7 0 7-5Q34 3 52 15Q70 3 60 3q0 5 7 5h37M52 1l3 4-3 4-3-4z'/%3E%3C/svg%3E")
+}
+.atlas.article-surface .article-copy :is(h2,h3) {color:#583b20;text-wrap:balance;scroll-margin-top:24px}
+.atlas.article-surface .article-copy h2 {border-bottom:1px solid var(--hair);padding:0 0 9px}
+.atlas.article-surface .article-copy h2:before {content:"";display:inline-block;width:9px;height:9px;margin:0 13px 5px 3px;border:1px solid var(--brass);transform:rotate(45deg)}
+.article-surface .article-facts {
+  border:1px solid #b59967;background:#eee3cd;border-radius:2px;box-shadow:0 5px 14px #55370e14;overflow-wrap:anywhere
+}
+.article-surface .article-facts summary {
+  background:#212c31;color:#f5d9a3;padding:15px 16px;font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase
+}
+.article-surface .article-facts summary:hover {background:#344147}
+.article-surface .article-facts summary:focus-visible {outline:2px solid #ffc567;outline-offset:-4px}
+.article-surface .article-facts>img,.character-gallery .atlas-card>img {
+  outline:1px solid #ffdf9bbe;outline-offset:-7px;border-radius:0
+}
+.article-surface .article-facts>img {aspect-ratio:4/5;height:auto}
+.article-surface .article-facts dl {padding:0 18px 5px}
+.article-surface .article-facts dl>div {border-color:#cbb892;padding:13px 0}
+.article-surface .article-facts dt {color:#705126;font:600 10px/1.5 system-ui,sans-serif;letter-spacing:.1em}
+.article-surface .article-facts dd {font:16px/1.4 Georgia,serif}
+.article-facts dd+dd {margin-top:5px}
+.state:before {content:"";display:inline-block;width:8px;height:8px;margin:0 9px 2px 1px;border:1px solid currentColor;transform:rotate(45deg)}
+.alive {color:#305e41}.alive:before {background:currentColor;border-radius:50%}
+.dead {color:#82382c}.dead:before {background:currentColor}
+.unknown {color:#695127}
+.atlas .character-gallery .atlas-card,.atlas .character-gallery .atlas-card:hover {
+  background:#efe5d2;border:1px solid #cbb386;border-radius:2px;text-align:center
+}
+.atlas .character-gallery .atlas-card:is(:hover,:focus-visible) {border-color:#926525;background:#fff6e4;box-shadow:0 5px 16px #57371420}
+.character-gallery .atlas-card-copy {padding:15px 9px 17px;gap:6px}
+.character-gallery .atlas-card-copy strong {font:normal clamp(19px,2vw,24px)/1.14 Georgia,serif;text-wrap:balance;color:#392a1d}
+.character-gallery .atlas-card-copy>span {font:italic 16px/1.3 Georgia,serif;color:#73522c}
+@media(max-width:760px){
+  .atlas.article-surface .article-layout:not(.without-facts) {grid-template-columns:1fr;gap:22px}
+  .article-surface .article-facts {grid-row:1}
+  .atlas.reading-surface.article-surface .article-facts>img {width:38%;height:auto;aspect-ratio:3/4;float:left;margin:0 14px 8px 0}
+  .article-surface .article-facts dl>div {padding:9px 0}
+  .article-surface .article-facts dd {font-size:15px}
+  .atlas.article-surface .article-copy,.atlas.article-surface .article-copy p {font-size:17px;line-height:1.65}
+  .rule {margin:10px 0 14px}
+  .atlas .character-gallery {gap:16px 10px}
+  .character-gallery .atlas-card-copy>span {font-size:14px}
+}
+.character-gallery .atlas-card-copy small {display:none}

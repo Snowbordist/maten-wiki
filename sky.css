@@ -1,0 +1,64 @@
+.sky-tools,.sky-trail{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.sky-tools{border-block:1px solid #bfa26a44;padding:14px 0;align-items:end}
+.sky-tools label{flex:1;min-width:145px;color:#dec799;font:13px system-ui,sans-serif}
+.sky-tools label:last-of-type{flex:1.6}
+.sky-tools select,.sky-tools button{width:100%;display:block;border:1px solid #b698605e;border-radius:4px;padding:8px 10px;background:#162127;color:#f3e6ce;font:15px Georgia,serif;min-height:40px;margin-top:6px;cursor:pointer}
+.sky-tools button{width:auto;color:#edcf91}
+.sky-tools :is(button,select):hover{border-color:#e7c480}
+.sky-trail:not(:empty){padding:15px 18px;background:#1a2529;border-left:2px solid #dabc7f;color:#f3deaf;margin-bottom:22px}
+.atlas .sky-trail a{color:#f6db9e;text-decoration:underline;text-underline-offset:4px;font:18px Georgia,serif}
+.sky-trail span{color:#d0c3aa;font:12px system-ui,sans-serif}
+.sky-trail span:before,.sky-trail span:after{content:" ─ ";color:#bb9760}
+.star-edge.mention{stroke-dasharray:5 6}
+.star-edge.manual{stroke:#9cdbf2}
+.star-edge:not(.active){opacity:.32}
+.star-layout{align-items:start}
+.star-layout .star-detail{align-self:start;min-width:0}
+.star-detail:empty{display:none}
+.star-detail img{height:155px;margin-bottom:0}
+.star-detail h2{font-size:25px;overflow-wrap:anywhere}
+.star-detail a{margin-top:10px;padding-top:10px;font-size:15px}
+.sky-list{max-height:225px;overflow:auto;scrollbar-width:thin;scrollbar-color:#bba67b transparent}
+.sky-list button{border-top:1px solid #ae956b55;font:16px Georgia,serif;width:100%;color:#493317;text-decoration:none}
+.sky-list button span{display:block;font:12px system-ui,sans-serif;color:#705431;margin-top:3px}
+.sky-list button:hover{background:#dbc38c44}
+.star-status,.star-hint,.star-note{font:13px/1.5 system-ui,sans-serif;color:#c4c2b8}
+.constellation :is(a,button,select):focus-visible{outline:2px solid #d4a655;outline-offset:-2px}
+.constellation .star-canvas svg{min-height:0}
+@media(max-width:760px){
+ .sky-tools{gap:8px}
+ .sky-tools label{min-width:120px}
+ .sky-tools label:last-of-type{min-width:60%}
+ .sky-tools select{font-size:14px;padding:6px 2px}
+ .atlas .constellation input.star-search{width:100%;max-width:none}
+ .sky-trail{flex-direction:column;align-items:flex-start;gap:6px}
+ .star-canvas{padding-bottom:48px}
+ .star-controls{flex-wrap:wrap}
+ .star-layout .star-detail img{width:90px;height:110px;float:left;margin:0 12px 10px 0}
+ .star-detail a{clear:both}
+ .star-layout{gap:10px}
+}
+.sky-tools label:first-child{flex:1.5} @media(max-width:760px){.sky-tools label,.sky-tools label:first-child,.sky-tools label:last-of-type{flex:1 1 40%;min-width:0}.sky-tools button{width:100%}}
+.constellation [data-section=mir]{--star:#85d3df}
+.constellation [data-section=personazhi]{--star:#f2bc73}
+.constellation [data-section=bogi]{--star:#ffedab}
+.constellation [data-section=artefakty]{--star:#c7a2fa}
+.constellation [data-section=sushchestva]{--star:#84d6ad}
+.constellation [data-section=fraktsii]{--star:#ef9291}
+.star-toolbar button[data-section]:not([data-section=""])::before,.star-detail>small:first-of-type::before{content:"";display:inline-block;width:8px;height:8px;margin-right:7px;background:var(--star);border-radius:50%;box-shadow:0 0 7px color-mix(in srgb,var(--star),transparent 50%)}
+.star-toolbar button[data-section][aria-pressed=true]::before,.star-detail>small:first-of-type::before{outline:1px solid #49361799}
+.star-canvas{isolation:isolate;background:radial-gradient(ellipse at 49% 46%,#c4995122,transparent 31%),radial-gradient(ellipse at 32% 61%,#4479892e,transparent 49%),radial-gradient(ellipse at 72% 33%,#79639224,transparent 48%)}
+.star-canvas:before{position:absolute;content:"";inset:0;background:repeating-radial-gradient(ellipse at 50% 45%,transparent 0 16%,#d5bf7c12 16.15%,transparent 16.35%);mask-image:radial-gradient(ellipse,black,transparent 77%);pointer-events:none}
+.star-node .sky-ring{stroke:var(--star);fill:var(--star);opacity:.76;pointer-events:none}
+.star-node .sky-ring circle{stroke-width:2}
+.star-node:not(.selected) .sky-ring{opacity:.42}
+.star-node .node-rim,.star-node.neighbor .node-rim,.star-node.selected .node-rim{stroke:var(--star)}
+.star-node.minor .node-rim{fill:var(--star);stroke:var(--star);filter:drop-shadow(0 0 5px var(--star))}
+.star-node.selected .node-rim{filter:drop-shadow(0 0 11px var(--star))}
+.star-node .node-orbit{stroke:var(--star)}
+.star-node .node-label rect{stroke:color-mix(in srgb,var(--star),transparent 62%)}
+.star-node:focus-visible .node-rim{stroke:#fff;stroke-width:4}
+.sky-cross{fill:#ffe7ac;opacity:.65;pointer-events:none;filter:drop-shadow(0 0 4px #efd092)}
+.travelling .node-label{opacity:.25}
+.star-node:not(.minor) .node-label{transition:opacity .16s}
+@media(prefers-reduced-motion:reduce){.star-node:not(.minor) .node-label{transition:none}}

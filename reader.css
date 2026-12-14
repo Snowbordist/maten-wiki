@@ -1,0 +1,56 @@
+html[data-reader] .atlas.reading-surface .wiki-shell{max-width:var(--read-width)}
+html[data-reader] .atlas.chronicle-surface .wiki-shell{max-width:calc(var(--read-width) - 140px)}
+html[data-reader] .atlas .wiki-page :is(.article-copy,.article-copy p,.article-copy li){
+ font-size:var(--read-size);line-height:var(--read-line)
+}
+html[data-reader] .atlas .wiki-page .article-copy{max-width:100%}
+html[data-reader] .article-layout.without-facts .article-main{max-width:calc(var(--read-width) - 380px)}
+.reader{position:relative;z-index:4;text-transform:none;letter-spacing:normal;font:14px/1.45 system-ui,sans-serif;color:#3c3024}
+.chronicle-surface .reader{float:right;margin:0 0 8px 12px}
+.reader summary,.reader button{cursor:pointer;border:1px solid #b5955f;background:#faf4e8;color:#67461e;border-radius:3px;padding:8px 12px}
+.reader summary{display:grid;place-items:center;list-style:none;min-height:42px;font:20px Georgia,serif}
+.reader summary::-webkit-details-marker{display:none}
+.reader[open] summary,.reader :is(summary,button):hover{background:#263338;color:#ffe0a3}
+.reader .controls{position:absolute;right:0;top:calc(100% + 6px);width:min(310px,88vw);max-height:68dvh;overflow:auto;overscroll-behavior:contain;padding:18px;background:#fff8eb;border:1px solid #b5955f;box-shadow:0 12px 40px #160c0538;border-radius:4px;text-align:left}
+.reader fieldset{padding:0 0 10px;border:none;border-bottom:1px solid #b596605e;margin:0}
+.reader legend{font:22px Georgia,serif;margin-bottom:8px}
+.reader label{display:block;cursor:pointer;padding:6px 0}
+.reader .controls>label{margin-top:6px}
+.reader output{float:right;font-variant-numeric:tabular-nums}
+.reader input{accent-color:#906226;cursor:pointer}
+.reader input[type=radio]{margin:0 9px 0 0}
+.reader input[type=range]{display:block;width:100%;margin:5px 0;height:24px}
+.reader :focus-visible{outline:2px solid #b48035;outline-offset:2px}
+@media(max-width:650px){
+ .atlas.article-surface .page-meta{display:grid;grid-template-columns:auto auto 1fr auto;gap:5px}
+ .page-meta .reader{grid-column:4;grid-row:1}
+ .page-meta .bookmark{grid-column:1/-1;grid-row:2;margin:5px 0 0 auto;min-height:36px}
+ .reader .controls{right:-12px}
+}
+html[data-reader=night]{color-scheme:dark;--reader-ink:#eee2cc;--reader-accent:#edc683;--leaf:#1b2429;--raised:#243138;--edge:#665942;--muted:#d3c2a7}
+html[data-reader=clean]{--reader-ink:#252525;--reader-accent:#58442e;--leaf:#fff;--raised:#f5f5f3;--edge:#d5d3cf;--muted:#514f4d}
+html:is([data-reader=night],[data-reader=clean]) .atlas.reading-surface{
+ background:var(--leaf);color:var(--reader-ink)
+}
+html:is([data-reader=night],[data-reader=clean]) .atlas .wiki-page{
+ background:var(--leaf);color:var(--reader-ink);outline:none;border-color:transparent;box-shadow:none;
+ & :is(h1,h2,h3,h4,p,li,dd,.article-copy,.article-copy p,.article-copy li,.threads strong,.threads span span,.reader,.reader legend,.session h2 a){color:var(--reader-ink)}
+ & :is(.page-meta,.page-meta a,.page-heading p:last-of-type,.page-kicker,.article-facts dt,.threads small,figcaption,.image-caption,.state,.session-index a){color:var(--muted)}
+ & :is(.article-facts,.article-toc,blockquote,pre,.threads a,.mentioned a,.controls,.reader summary,.reader button,.bookmark){background:var(--raised);border-color:var(--edge);color:var(--reader-ink)}
+ & :is(a,.article-copy a,.article-facts dd a,.mentioned summary,.relations summary,.reader summary,.reader button,.bookmark,.session-index [aria-current]){color:var(--reader-accent)}
+ & :is(.article-facts dl>div,.session-index,.session-actions a,.session,.mentioned,.relations,.article-copy h2){border-color:var(--edge)}
+ & :is(.threads a,.reader summary,.reader button,.bookmark,.mentioned a,.session-actions a):hover{background:var(--reader-accent);color:var(--leaf)}
+ & .threads a:hover{background:var(--raised);border-color:var(--reader-accent)}
+ & .article-copy>p:first-child::first-letter{color:var(--reader-accent)}
+ & .reader input{accent-color:var(--reader-accent)}
+}
+html[data-reader=night] .wiki-page .rule{color:#d7ae69}
+html[data-reader=night] .wiki-page .alive{color:#a1d6af}
+html[data-reader=night] .wiki-page .dead{color:#ffada1}
+html[data-reader=clean] .atlas .wiki-page .article-copy>p:first-child::first-letter{float:none;font:inherit;padding:0;color:inherit}
+html[data-reader=clean] .wiki-page :is(.rule,.article-copy:after,.article-copy h2:before,.relations h2:before){display:none}
+html[data-reader=clean] .wiki-page .article-facts{box-shadow:none}
+html[data-reader=clean] .wiki-page .article-facts>img{outline:none}
+html[data-reader=clean] .wiki-footer{color:#534b41}
+.atlas.article-surface .wiki-page .page-meta{position:relative;z-index:8;overflow:visible}
+

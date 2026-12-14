@@ -1,0 +1,9 @@
+.progress-choice,.atlas .progress-choice,#library .progress-choice{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font:14px/1.4 system-ui,sans-serif;color:var(--reader-ink,#594227);margin:18px 0}
+.progress-choice select{font:inherit;padding:9px 12px;border:1px solid #b39660;background:var(--raised,#fff9ee);color:inherit;border-radius:3px;max-width:100%;cursor:pointer}
+#library .progress-choice{margin:0 22px 14px;color:#594227;--raised:#fff9ee;color-scheme:light}
+.progress-note{margin:18px 0;padding:18px;border-left:2px solid #ae894d;background:var(--raised,#eee3cf);color:var(--reader-ink,#51412d);font:17px/1.5 Georgia,serif}
+.progress-note .progress-choice{margin-bottom:0}
+.sealed{scroll-margin-top:12px}
+.sealed header h2:after{content:"  ◇";color:#a8824d}
+@media(max-width:550px){#library .progress-choice{font-size:12px;gap:4px;margin:0 12px 8px}#library .progress-choice select{padding:6px}}
+.filtering body{visibility:hidden}

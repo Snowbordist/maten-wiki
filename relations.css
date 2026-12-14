@@ -1,0 +1,29 @@
+.relations{clear:both;margin-top:42px;border-top:1px solid #be9f6a;padding-top:22px}
+.atlas .relations h2{font:normal 32px/1.2 Georgia,serif;color:#3e2c1b;margin:0}
+.relations h2:before{content:"✧";color:#98652a;margin-right:10px}
+.atlas .relations h3{font:normal 21px/1.3 Georgia,serif;color:#624422;margin:23px 0 12px}
+.threads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.threads:has(mark){grid-template-columns:1fr}
+.atlas .threads a{display:flex;gap:15px;align-items:center;padding:12px;background:#f1e7d5;border:1px solid #d7c3a0;text-decoration:none;color:#392d21;overflow-wrap:anywhere}
+.threads a:only-child{grid-column:1/-1}
+.threads img,.threads i{width:54px;height:68px;object-fit:cover;object-position:top;outline:1px solid #d7b675;outline-offset:-4px;flex:none}
+.threads i{display:grid;place-items:center;font:29px Georgia;color:#f2cc86;background:#253136}
+.threads strong{display:block;font:normal 21px/1.2 Georgia,serif}
+.threads small{display:block;font:600 10px/1.4 system-ui,sans-serif;color:#755225;text-transform:uppercase;letter-spacing:.09em;margin-bottom:4px}
+.threads span span{display:block;font:16px/1.45 Georgia,serif;color:#564836;margin-top:5px}
+.threads mark{background:#ead2a1;color:#432f12}
+.atlas :is(.threads,.mentioned) a:hover{background:#fff6e3;border-color:#a87c41}
+.atlas :is(.relations,.mentioned) :focus-visible{outline:2px solid #885922;outline-offset:2px}
+.atlas :is(.relations,.mentioned) summary{cursor:pointer;color:#725023;padding:12px 0;font:16px/1.4 Georgia,serif}
+.mentioned{border-block:1px solid #cfb992;margin:22px 0}
+.mentioned div{display:flex;flex-wrap:wrap;gap:7px;padding:4px 0 16px}
+.atlas .mentioned a{font:16px/1.3 Georgia,serif;color:#553a19;padding:9px;border:1px solid #d5bd95;background:#f1e7d5;text-decoration:none}
+@media(max-width:740px){
+ .threads{grid-template-columns:1fr}
+ .atlas .threads a{gap:10px;padding:10px}
+ .threads strong{font-size:19px}
+ .threads img,.threads i{width:43px;height:56px}
+ .threads:has(mark) i{display:none}
+}
+html:has(.session:target){scroll-behavior:auto} .session{scroll-margin-top:16px}
+.atlas .relations .see-stars{display:inline-block;color:var(--reader-accent,#70471b);padding:12px 0;text-underline-offset:4px;font:17px Georgia,serif}
