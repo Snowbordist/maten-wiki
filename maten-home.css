@@ -289,3 +289,15 @@ button, input { font: inherit; }
   .cover-title h1 { font-size: clamp(55px, 14vh, 80px); }
   .cover-title p { margin-top: 4px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-search[open] { animation: title-arrival 190ms var(--ease-out); }
+  .home-search[open]::backdrop { animation: search-dim 160ms ease-out; }
+  .search-button { transition: color 150ms ease, scale 130ms var(--ease-out); }
+  .search-button:active { scale: .96; }
+}
+
+@keyframes search-dim {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
