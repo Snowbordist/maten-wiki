@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "63061183-5617-47f4-be84-f90d3b5a50e3",
+  "revision": "46f901fb-c148-4923-8803-6a9d518ac615",
   "articles": [
     {
       "id": "personazhi/lior-vess",
@@ -980,14 +980,15 @@
       "facts": [],
       "images": [
         {
-          "role": "card",
-          "src": "/maten-wiki/vstuplenie-card.png",
-          "caption": "Великая дуэль",
-          "alt": "Великая дуэль",
-          "position": 50
+          "src": "/maten-wiki/media/6c849e23-22a1-49a7-8f3c-df1219c2bd53.webp",
+          "role": "hero",
+          "caption": "",
+          "alt": "Иллюстрация",
+          "position": 0
         }
       ],
-      "imported": true
+      "imported": true,
+      "updated": "2026-12-15T04:03:55.775Z"
     },
     {
       "id": "fraktsii/gildiya-iskateley",
