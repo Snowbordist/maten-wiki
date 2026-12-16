@@ -1788,5 +1788,33 @@
   "wikiId": "maten-campaign",
   "mapLinks": {
     "settlement-22": "mir/sil-ford"
+  },
+  "atlasEdition": "public",
+  "atlasPlaces": {
+    "settlement-01": "Карана-Дан",
+    "settlement-02": "Орхар",
+    "settlement-03": "Тарн-Кель",
+    "settlement-04": "Ургаш",
+    "settlement-05": "Саар",
+    "settlement-06": "Карн-Дур",
+    "settlement-07": "Брогхольм",
+    "settlement-08": "Хальдрак",
+    "settlement-09": "Рунные Врата",
+    "settlement-10": "Велиссар",
+    "settlement-11": "Остран",
+    "settlement-12": "Сол’Атир",
+    "settlement-13": "Аурис",
+    "settlement-14": "Эдит-Тар",
+    "settlement-15": "Дракмора",
+    "settlement-16": "Резгар",
+    "settlement-17": "Варкас",
+    "settlement-18": "Нимвэйл",
+    "settlement-19": "Арканор",
+    "settlement-20": "Лунная гавань",
+    "settlement-21": "Вал'мир",
+    "settlement-22": "Сил'Форд",
+    "settlement-23": "Лок'Антил",
+    "settlement-24": "Мор'Тейн",
+    "settlement-25": "Кардесс"
   }
 }

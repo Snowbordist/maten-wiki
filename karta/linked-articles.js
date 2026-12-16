@@ -1,0 +1,1 @@
+window.atlasArticles={"settlement-22":{"id":"mir/sil-ford","title":"Сил'Форд","summary":"Эльмария/Города"}}
